@@ -1,0 +1,52 @@
+{
+  "uid" : "5b4e561ab86f0659",
+  "name" : "Создание заказа - можно указать оба цвета",
+  "fullName" : "test_create_order.TestCreateOrder#test_create_order_with_both_colors_returns_track",
+  "historyId" : "6c8abbb96166683a6c033925678c1908",
+  "time" : {
+    "start" : 1775741486279,
+    "stop" : 1775741486660,
+    "duration" : 381
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "suite",
+    "value" : "test_create_order"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestCreateOrder"
+  }, {
+    "name" : "host",
+    "value" : "HOME-PC"
+  }, {
+    "name" : "thread",
+    "value" : "4744-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_create_order"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "5b4e561ab86f0659.json",
+  "parameterValues" : [ ]
+}

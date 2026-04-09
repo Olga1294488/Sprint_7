@@ -1,0 +1,293 @@
+{
+  "uid" : "b1a8273437954620fa374b796ffaacdd",
+  "name" : "behaviors",
+  "children" : [ {
+    "name" : "Создание курьера - успешный запрос возвращает код 201",
+    "uid" : "20bdb617a3860571",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741480682,
+      "stop" : 1775741481164,
+      "duration" : 482
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Создание курьера - успешный запрос возвращает ok true",
+    "uid" : "be23af576901ad2b",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741481167,
+      "stop" : 1775741481658,
+      "duration" : 491
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Создание курьера - нельзя создать двух одинаковых курьеров (код 409)",
+    "uid" : "bfbe7ecbdcb2ec10",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741481661,
+      "stop" : 1775741482529,
+      "duration" : 868
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Создание курьера - ошибка при создании дубликата содержит правильное сообщение",
+    "uid" : "c5d98cb7e6002ed4",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741482532,
+      "stop" : 1775741483344,
+      "duration" : 812
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Создание курьера - запрос без логина возвращает код 400",
+    "uid" : "eb29c9bda596a1a9",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741483346,
+      "stop" : 1775741483731,
+      "duration" : 385
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Создание курьера - запрос без логина возвращает ошибку",
+    "uid" : "850783011356678a",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741483733,
+      "stop" : 1775741484130,
+      "duration" : 397
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Создание курьера - запрос без пароля возвращает код 400",
+    "uid" : "4e383e55971e36cd",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741484132,
+      "stop" : 1775741484583,
+      "duration" : 451
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Создание курьера - запрос без пароля возвращает ошибку",
+    "uid" : "f6f573d799c5a8b5",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741484586,
+      "stop" : 1775741484974,
+      "duration" : 388
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Создание курьера - можно создать курьера без firstName (код 201)",
+    "uid" : "ce954a9589296942",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741484976,
+      "stop" : 1775741485379,
+      "duration" : 403
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Создание заказа - можно указать цвет BLACK",
+    "uid" : "8d5660ad5895be06",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741485382,
+      "stop" : 1775741485830,
+      "duration" : 448
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Создание заказа - можно указать цвет GREY",
+    "uid" : "a0bfadc04db01a75",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741485832,
+      "stop" : 1775741486276,
+      "duration" : 444
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Создание заказа - можно указать оба цвета",
+    "uid" : "5b4e561ab86f0659",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741486279,
+      "stop" : 1775741486660,
+      "duration" : 381
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Создание заказа - можно не указывать цвет",
+    "uid" : "7cb2d6ab525a6630",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741486662,
+      "stop" : 1775741487052,
+      "duration" : 390
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Создание заказа - track является числом",
+    "uid" : "6efff92c7822638b",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741487055,
+      "stop" : 1775741487444,
+      "duration" : 389
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Список заказов - запрос возвращает код 200",
+    "uid" : "cfe6dae886ce870f",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741487447,
+      "stop" : 1775741500342,
+      "duration" : 12895
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Список заказов - тело ответа содержит список orders",
+    "uid" : "813e8a517e40860",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741500344,
+      "stop" : 1775741511597,
+      "duration" : 11253
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Список заказов - orders является списком",
+    "uid" : "c268ff8731df84f1",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741511599,
+      "stop" : 1775741521415,
+      "duration" : 9816
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Логин курьера - успешный запрос возвращает код 200",
+    "uid" : "f4421ed4e3a2fe46",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741521418,
+      "stop" : 1775741522280,
+      "duration" : 862
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Логин курьера - успешный запрос возвращает id",
+    "uid" : "477e181e2e67e91",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741522283,
+      "stop" : 1775741523048,
+      "duration" : 765
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Логин курьера - id является числом",
+    "uid" : "a89fcc4942b562e2",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741523051,
+      "stop" : 1775741523906,
+      "duration" : 855
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Логин курьера - запрос без логина возвращает код 400",
+    "uid" : "e559282aba432b5e",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741523908,
+      "stop" : 1775741524324,
+      "duration" : 416
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Логин курьера - запрос без пароля возвращает код 400",
+    "uid" : "aaed7e51e5c57c71",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741524326,
+      "stop" : 1775741584708,
+      "duration" : 60382
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Логин курьера - неверный логин возвращает код 404",
+    "uid" : "600970227d2fe396",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741584710,
+      "stop" : 1775741591547,
+      "duration" : 6837
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Логин курьера - неверный пароль возвращает код 404",
+    "uid" : "df2713b6550182e8",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1775741591550,
+      "stop" : 1775741604251,
+      "duration" : 12701
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  } ]
+}

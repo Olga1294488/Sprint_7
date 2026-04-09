@@ -1,0 +1,52 @@
+{
+  "uid" : "20bdb617a3860571",
+  "name" : "Создание курьера - успешный запрос возвращает код 201",
+  "fullName" : "test_create_courier.TestCreateCourier#test_create_courier_returns_201_status_code",
+  "historyId" : "cac6cc4e16f0e7ac46ca90c6d638fbcd",
+  "time" : {
+    "start" : 1775741480682,
+    "stop" : 1775741481164,
+    "duration" : 482
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "suite",
+    "value" : "test_create_courier"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestCreateCourier"
+  }, {
+    "name" : "host",
+    "value" : "HOME-PC"
+  }, {
+    "name" : "thread",
+    "value" : "4744-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_create_courier"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "20bdb617a3860571.json",
+  "parameterValues" : [ ]
+}

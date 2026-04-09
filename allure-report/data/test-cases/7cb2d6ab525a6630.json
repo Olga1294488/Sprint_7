@@ -1,0 +1,52 @@
+{
+  "uid" : "7cb2d6ab525a6630",
+  "name" : "Создание заказа - можно не указывать цвет",
+  "fullName" : "test_create_order.TestCreateOrder#test_create_order_without_color_returns_track",
+  "historyId" : "6b6734acd31f58ec73b370c7a7e71c7d",
+  "time" : {
+    "start" : 1775741486662,
+    "stop" : 1775741487052,
+    "duration" : 390
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "suite",
+    "value" : "test_create_order"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestCreateOrder"
+  }, {
+    "name" : "host",
+    "value" : "HOME-PC"
+  }, {
+    "name" : "thread",
+    "value" : "4744-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_create_order"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "7cb2d6ab525a6630.json",
+  "parameterValues" : [ ]
+}
