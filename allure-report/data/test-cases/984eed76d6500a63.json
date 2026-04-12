@@ -1,0 +1,188 @@
+{
+  "uid" : "984eed76d6500a63",
+  "name" : "Логин курьера с корректными данными - возвращает код 200 и id",
+  "fullName" : "tests.test_login_courier.TestLoginCourier#test_courier_login_success",
+  "historyId" : "a5cc22a305640c38c855e05598d8d235",
+  "time" : {
+    "start" : 1775991973285,
+    "stop" : 1775991973697,
+    "duration" : 412
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "create_courier_and_get_data",
+    "time" : {
+      "start" : 1775991972403,
+      "stop" : 1775991973284,
+      "duration" : 881
+    },
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Отправка POST запроса на '/api/v1/courier/login'",
+      "time" : {
+        "start" : 1775991972801,
+        "stop" : 1775991973283,
+        "duration" : 482
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "c62af81e16a72899",
+        "name" : "Request URL",
+        "source" : "c62af81e16a72899.txt",
+        "type" : "text/plain",
+        "size" : 66
+      }, {
+        "uid" : "dbdaee371102fe96",
+        "name" : "Request JSON",
+        "source" : "dbdaee371102fe96.txt",
+        "type" : "text/plain",
+        "size" : 49
+      }, {
+        "uid" : "2757cdddf3192e9",
+        "name" : "Response Status",
+        "source" : "2757cdddf3192e9.txt",
+        "type" : "text/plain",
+        "size" : 3
+      }, {
+        "uid" : "7d6a1223c5a5d8e3",
+        "name" : "Response Body",
+        "source" : "7d6a1223c5a5d8e3.txt",
+        "type" : "text/plain",
+        "size" : 13
+      } ],
+      "parameters" : [ {
+        "name" : "endpoint",
+        "value" : "'/api/v1/courier/login'"
+      }, {
+        "name" : "data",
+        "value" : "None"
+      }, {
+        "name" : "json",
+        "value" : "{'login': 'pcqgkjpqhy', 'password': 'aqdyzpdcpq'}"
+      }, {
+        "name" : "headers",
+        "value" : "None"
+      } ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "attachmentsCount" : 4,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 1,
+    "hasContent" : true,
+    "attachmentsCount" : 4,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Отправка POST запроса на '/api/v1/courier/login'",
+      "time" : {
+        "start" : 1775991973285,
+        "stop" : 1775991973695,
+        "duration" : 410
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "796fcf9293ae11e2",
+        "name" : "Request URL",
+        "source" : "796fcf9293ae11e2.txt",
+        "type" : "text/plain",
+        "size" : 66
+      }, {
+        "uid" : "1c5cceb5ee2ac820",
+        "name" : "Request JSON",
+        "source" : "1c5cceb5ee2ac820.txt",
+        "type" : "text/plain",
+        "size" : 49
+      }, {
+        "uid" : "51daffb28b71ebc7",
+        "name" : "Response Status",
+        "source" : "51daffb28b71ebc7.txt",
+        "type" : "text/plain",
+        "size" : 3
+      }, {
+        "uid" : "c5ff9887baee2f3c",
+        "name" : "Response Body",
+        "source" : "c5ff9887baee2f3c.txt",
+        "type" : "text/plain",
+        "size" : 13
+      } ],
+      "parameters" : [ {
+        "name" : "endpoint",
+        "value" : "'/api/v1/courier/login'"
+      }, {
+        "name" : "data",
+        "value" : "None"
+      }, {
+        "name" : "json",
+        "value" : "{'login': 'pcqgkjpqhy', 'password': 'aqdyzpdcpq'}"
+      }, {
+        "name" : "headers",
+        "value" : "None"
+      } ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "attachmentsCount" : 4,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 1,
+    "hasContent" : true,
+    "attachmentsCount" : 4,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "story",
+    "value" : "Позитивные тесты"
+  }, {
+    "name" : "feature",
+    "value" : "Логин курьера"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_login_courier"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestLoginCourier"
+  }, {
+    "name" : "host",
+    "value" : "HOME-PC"
+  }, {
+    "name" : "thread",
+    "value" : "3824-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_login_courier"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "984eed76d6500a63.json",
+  "parameterValues" : [ ]
+}

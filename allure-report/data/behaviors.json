@@ -1,0 +1,285 @@
+{
+  "uid" : "b1a8273437954620fa374b796ffaacdd",
+  "name" : "behaviors",
+  "children" : [ {
+    "name" : "Создание курьера",
+    "children" : [ {
+      "name" : "Позитивные тесты",
+      "children" : [ {
+        "name" : "Создание курьера с корректными данными - возвращает код 201",
+        "uid" : "d88105f40db38f60",
+        "parentUid" : "1627e75c4fb6ec99f655874b7c263cbd",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991930972,
+          "stop" : 1775991931443,
+          "duration" : 471
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Создание курьера с корректными данными - возвращает ok true",
+        "uid" : "8fcb18abe9095f65",
+        "parentUid" : "1627e75c4fb6ec99f655874b7c263cbd",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991931445,
+          "stop" : 1775991931893,
+          "duration" : 448
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Создание курьера без firstName - возвращает код 201",
+        "uid" : "1b8e85e1348d0868",
+        "parentUid" : "1627e75c4fb6ec99f655874b7c263cbd",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991931895,
+          "stop" : 1775991932271,
+          "duration" : 376
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "1627e75c4fb6ec99f655874b7c263cbd"
+    }, {
+      "name" : "Негативные тесты",
+      "children" : [ {
+        "name" : "Создание дубликата курьера - возвращает код 409 и сообщение об ошибке",
+        "uid" : "eeeaaf1316d3b321",
+        "parentUid" : "691026fb67feda0f8d2f53d4a9885132",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991933041,
+          "stop" : 1775991933437,
+          "duration" : 396
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "691026fb67feda0f8d2f53d4a9885132"
+    }, {
+      "name" : "Негативные тесты - валидация",
+      "children" : [ {
+        "name" : "Создание курьера с отсутствующими обязательными полями",
+        "uid" : "2d1215fa06e94420",
+        "parentUid" : "1bdc5a7910c3b5d8f360df396035d5ea",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991933440,
+          "stop" : 1775991933810,
+          "duration" : 370
+        },
+        "flaky" : false,
+        "parameters" : [ "'login'" ]
+      }, {
+        "name" : "Создание курьера с отсутствующими обязательными полями",
+        "uid" : "8398e8212e443092",
+        "parentUid" : "1bdc5a7910c3b5d8f360df396035d5ea",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991933813,
+          "stop" : 1775991934186,
+          "duration" : 373
+        },
+        "flaky" : false,
+        "parameters" : [ "'password'" ]
+      } ],
+      "uid" : "1bdc5a7910c3b5d8f360df396035d5ea"
+    } ],
+    "uid" : "7a4c8698dca1fae12dcbde5685cd616c"
+  }, {
+    "name" : "Создание заказа",
+    "children" : [ {
+      "name" : "Параметризация цветов",
+      "children" : [ {
+        "name" : "Создание заказа с различными вариантами цветов - возвращает track",
+        "uid" : "fe6e684079fad39e",
+        "parentUid" : "e0aaafdabfb0036d63d8957bb54f5df8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991934189,
+          "stop" : 1775991934608,
+          "duration" : 419
+        },
+        "flaky" : false,
+        "parameters" : [ "['BLACK']", "'только BLACK'" ]
+      }, {
+        "name" : "Создание заказа с различными вариантами цветов - возвращает track",
+        "uid" : "228c1b6c3bc8e0e1",
+        "parentUid" : "e0aaafdabfb0036d63d8957bb54f5df8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991934610,
+          "stop" : 1775991935050,
+          "duration" : 440
+        },
+        "flaky" : false,
+        "parameters" : [ "['GREY']", "'только GREY'" ]
+      }, {
+        "name" : "Создание заказа с различными вариантами цветов - возвращает track",
+        "uid" : "9622b222b3d0e63c",
+        "parentUid" : "e0aaafdabfb0036d63d8957bb54f5df8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991935054,
+          "stop" : 1775991935466,
+          "duration" : 412
+        },
+        "flaky" : false,
+        "parameters" : [ "['BLACK', 'GREY']", "'оба цвета'" ]
+      }, {
+        "name" : "Создание заказа с различными вариантами цветов - возвращает track",
+        "uid" : "446f98c0ef4a1282",
+        "parentUid" : "e0aaafdabfb0036d63d8957bb54f5df8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991935469,
+          "stop" : 1775991935879,
+          "duration" : 410
+        },
+        "flaky" : false,
+        "parameters" : [ "None", "'без указания цвета'" ]
+      } ],
+      "uid" : "e0aaafdabfb0036d63d8957bb54f5df8"
+    }, {
+      "name" : "Позитивные тесты",
+      "children" : [ {
+        "name" : "Создание заказа - track является числом",
+        "uid" : "408b4e4e86e446ff",
+        "parentUid" : "11b8511a9f7979bf20fd8af5f900263d",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991935882,
+          "stop" : 1775991936331,
+          "duration" : 449
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "11b8511a9f7979bf20fd8af5f900263d"
+    } ],
+    "uid" : "b9ede9cdea3ec7436187010dae6669bb"
+  }, {
+    "name" : "Получение списка заказов",
+    "children" : [ {
+      "name" : "Позитивные тесты",
+      "children" : [ {
+        "name" : "Запрос списка заказов - возвращает код 200",
+        "uid" : "ba674cef7da78b1f",
+        "parentUid" : "d71515a00a7a18f1c7aca2a8c2ddfe44",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991936332,
+          "stop" : 1775991949487,
+          "duration" : 13155
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Запрос списка заказов - тело ответа содержит поле orders",
+        "uid" : "b0eb9dc63ac788eb",
+        "parentUid" : "d71515a00a7a18f1c7aca2a8c2ddfe44",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991949489,
+          "stop" : 1775991961007,
+          "duration" : 11518
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Запрос списка заказов - orders является списком",
+        "uid" : "436bb97e3f7603d3",
+        "parentUid" : "d71515a00a7a18f1c7aca2a8c2ddfe44",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991961010,
+          "stop" : 1775991972400,
+          "duration" : 11390
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "d71515a00a7a18f1c7aca2a8c2ddfe44"
+    } ],
+    "uid" : "0d32bc4af72bd0be030f763fc5905d51"
+  }, {
+    "name" : "Логин курьера",
+    "children" : [ {
+      "name" : "Позитивные тесты",
+      "children" : [ {
+        "name" : "Логин курьера с корректными данными - возвращает код 200 и id",
+        "uid" : "984eed76d6500a63",
+        "parentUid" : "095ad6b372a2b34a84983c3261c48259",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991973285,
+          "stop" : 1775991973697,
+          "duration" : 412
+        },
+        "flaky" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "095ad6b372a2b34a84983c3261c48259"
+    }, {
+      "name" : "Негативные тесты - валидация",
+      "children" : [ {
+        "name" : "Логин курьера с отсутствующими полями - возвращает код 400",
+        "uid" : "9ddbefbd6d675ef7",
+        "parentUid" : "e8ba50971034a3745059bdeba65d2693",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991973699,
+          "stop" : 1775991974063,
+          "duration" : 364
+        },
+        "flaky" : false,
+        "parameters" : [ "'login'" ]
+      }, {
+        "name" : "Логин курьера с отсутствующими полями - возвращает код 400",
+        "uid" : "5bf998d8c9230abd",
+        "parentUid" : "e8ba50971034a3745059bdeba65d2693",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775991974065,
+          "stop" : 1775992034378,
+          "duration" : 60313
+        },
+        "flaky" : false,
+        "parameters" : [ "'password'" ]
+      } ],
+      "uid" : "e8ba50971034a3745059bdeba65d2693"
+    }, {
+      "name" : "Негативные тесты",
+      "children" : [ {
+        "name" : "Логин курьера с неверными учетными данными - возвращает код 404",
+        "uid" : "efa58b3ea2dfb813",
+        "parentUid" : "499f61754de6b31bc49a52c32bb6c26f",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775992035361,
+          "stop" : 1775992035764,
+          "duration" : 403
+        },
+        "flaky" : false,
+        "parameters" : [ "'login'" ]
+      }, {
+        "name" : "Логин курьера с неверными учетными данными - возвращает код 404",
+        "uid" : "27a3d5ec318a3b98",
+        "parentUid" : "499f61754de6b31bc49a52c32bb6c26f",
+        "status" : "passed",
+        "time" : {
+          "start" : 1775992036539,
+          "stop" : 1775992036952,
+          "duration" : 413
+        },
+        "flaky" : false,
+        "parameters" : [ "'password'" ]
+      } ],
+      "uid" : "499f61754de6b31bc49a52c32bb6c26f"
+    } ],
+    "uid" : "2669c82b50c0a7ec008c822916161807"
+  } ]
+}

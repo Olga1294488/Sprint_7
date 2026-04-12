@@ -1,0 +1,115 @@
+{
+  "uid" : "5bf998d8c9230abd",
+  "name" : "Логин курьера с отсутствующими полями - возвращает код 400",
+  "fullName" : "tests.test_login_courier.TestLoginCourier#test_courier_login_missing_fields",
+  "historyId" : "6bf05de7bb67369694741cf6ba82cd31",
+  "time" : {
+    "start" : 1775991974065,
+    "stop" : 1775992034378,
+    "duration" : 60313
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Отправка POST запроса на '/api/v1/courier/login'",
+      "time" : {
+        "start" : 1775991974066,
+        "stop" : 1775992034373,
+        "duration" : 60307
+      },
+      "status" : "broken",
+      "statusMessage" : "requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='qa-scooter.praktikum-services.ru', port=443): Read timed out. (read timeout=60)\n",
+      "statusTrace" : "  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\allure_commons\\_allure.py\", line 192, in impl\n    return func(*a, **kw)\n  File \"C:\\Users\\User\\Desktop\\Sprint_7\\api_client.py\", line 28, in post\n    response = self.session.post(url, data=data, json=json, headers=headers, timeout=self.timeout)\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\requests\\sessions.py\", line 637, in post\n    return self.request(\"POST\", url, data=data, json=json, **kwargs)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\requests\\sessions.py\", line 589, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\requests\\sessions.py\", line 703, in send\n    r = adapter.send(request, **kwargs)\n  File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\requests\\adapters.py\", line 532, in send\n    raise ReadTimeout(e, request=request)\n",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "24638c3cb0570939",
+        "name" : "Request URL",
+        "source" : "24638c3cb0570939.txt",
+        "type" : "text/plain",
+        "size" : 66
+      }, {
+        "uid" : "5c347f5e5d6850fa",
+        "name" : "Request JSON",
+        "source" : "5c347f5e5d6850fa.txt",
+        "type" : "text/plain",
+        "size" : 23
+      } ],
+      "parameters" : [ {
+        "name" : "endpoint",
+        "value" : "'/api/v1/courier/login'"
+      }, {
+        "name" : "data",
+        "value" : "None"
+      }, {
+        "name" : "json",
+        "value" : "{'login': 'jprmfvmdbd'}"
+      }, {
+        "name" : "headers",
+        "value" : "None"
+      } ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "attachmentsCount" : 2,
+      "shouldDisplayMessage" : true
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 1,
+    "hasContent" : true,
+    "attachmentsCount" : 2,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "Логин курьера"
+  }, {
+    "name" : "story",
+    "value" : "Негативные тесты - валидация"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_login_courier"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestLoginCourier"
+  }, {
+    "name" : "host",
+    "value" : "HOME-PC"
+  }, {
+    "name" : "thread",
+    "value" : "3824-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_login_courier"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "missing_field",
+    "value" : "'password'"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "5bf998d8c9230abd.json",
+  "parameterValues" : [ "'password'" ]
+}

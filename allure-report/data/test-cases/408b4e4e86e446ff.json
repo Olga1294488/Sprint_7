@@ -1,0 +1,122 @@
+{
+  "uid" : "408b4e4e86e446ff",
+  "name" : "Создание заказа - track является числом",
+  "fullName" : "tests.test_create_order.TestCreateOrder#test_create_order_track_is_integer",
+  "historyId" : "f75cd596ec4aad1dcc4d9ae293b8f5a7",
+  "time" : {
+    "start" : 1775991935882,
+    "stop" : 1775991936331,
+    "duration" : 449
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Отправка POST запроса на '/api/v1/orders'",
+      "time" : {
+        "start" : 1775991935883,
+        "stop" : 1775991936330,
+        "duration" : 447
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "9f51ad2ad29646a9",
+        "name" : "Request URL",
+        "source" : "9f51ad2ad29646a9.txt",
+        "type" : "text/plain",
+        "size" : 59
+      }, {
+        "uid" : "6b0c8365d30c09a9",
+        "name" : "Request JSON",
+        "source" : "6b0c8365d30c09a9.txt",
+        "type" : "text/plain",
+        "size" : 236
+      }, {
+        "uid" : "6e7b4513a6cebd56",
+        "name" : "Response Status",
+        "source" : "6e7b4513a6cebd56.txt",
+        "type" : "text/plain",
+        "size" : 3
+      }, {
+        "uid" : "cf59d33bf80c932e",
+        "name" : "Response Body",
+        "source" : "cf59d33bf80c932e.txt",
+        "type" : "text/plain",
+        "size" : 16
+      } ],
+      "parameters" : [ {
+        "name" : "endpoint",
+        "value" : "'/api/v1/orders'"
+      }, {
+        "name" : "data",
+        "value" : "None"
+      }, {
+        "name" : "json",
+        "value" : "{'firstName': 'Алексей', 'lastName': 'Иванов', 'address': 'ул. Центральная, 1', 'metroStation': 1, 'phone': '+79991234567', 'rentTime': 5, 'deliveryDate': '2024-12-31', 'comment': 'Тестовый заказ'}"
+      }, {
+        "name" : "headers",
+        "value" : "None"
+      } ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "attachmentsCount" : 4,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 1,
+    "hasContent" : true,
+    "attachmentsCount" : 4,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "story",
+    "value" : "Позитивные тесты"
+  }, {
+    "name" : "feature",
+    "value" : "Создание заказа"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_create_order"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestCreateOrder"
+  }, {
+    "name" : "host",
+    "value" : "HOME-PC"
+  }, {
+    "name" : "thread",
+    "value" : "3824-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_create_order"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "408b4e4e86e446ff.json",
+  "parameterValues" : [ ]
+}
