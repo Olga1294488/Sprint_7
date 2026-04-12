@@ -1,0 +1,113 @@
+{
+  "uid" : "ba674cef7da78b1f",
+  "name" : "Запрос списка заказов - возвращает код 200",
+  "fullName" : "tests.test_get_orders.TestGetOrders#test_get_orders_returns_200",
+  "historyId" : "ed7781e82acc5121d3580b2c3993a1b1",
+  "time" : {
+    "start" : 1775991936332,
+    "stop" : 1775991949487,
+    "duration" : 13155
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Отправка GET запроса на '/api/v1/orders'",
+      "time" : {
+        "start" : 1775991936332,
+        "stop" : 1775991949485,
+        "duration" : 13153
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "a3a034b7c97da912",
+        "name" : "Request URL",
+        "source" : "a3a034b7c97da912.txt",
+        "type" : "text/plain",
+        "size" : 59
+      }, {
+        "uid" : "979635c174b06615",
+        "name" : "Response Status",
+        "source" : "979635c174b06615.txt",
+        "type" : "text/plain",
+        "size" : 3
+      }, {
+        "uid" : "191dde47bea5b344",
+        "name" : "Response Body",
+        "source" : "191dde47bea5b344.txt",
+        "type" : "text/plain",
+        "size" : 25663
+      } ],
+      "parameters" : [ {
+        "name" : "endpoint",
+        "value" : "'/api/v1/orders'"
+      }, {
+        "name" : "params",
+        "value" : "None"
+      }, {
+        "name" : "headers",
+        "value" : "None"
+      } ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "attachmentsCount" : 3,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 1,
+    "hasContent" : true,
+    "attachmentsCount" : 3,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "story",
+    "value" : "Позитивные тесты"
+  }, {
+    "name" : "feature",
+    "value" : "Получение списка заказов"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_get_orders"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestGetOrders"
+  }, {
+    "name" : "host",
+    "value" : "HOME-PC"
+  }, {
+    "name" : "thread",
+    "value" : "3824-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_get_orders"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "ba674cef7da78b1f.json",
+  "parameterValues" : [ ]
+}

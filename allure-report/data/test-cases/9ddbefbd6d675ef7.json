@@ -1,0 +1,125 @@
+{
+  "uid" : "9ddbefbd6d675ef7",
+  "name" : "Логин курьера с отсутствующими полями - возвращает код 400",
+  "fullName" : "tests.test_login_courier.TestLoginCourier#test_courier_login_missing_fields",
+  "historyId" : "3b81cd2e9443fe7d2e7207fec7f2db6b",
+  "time" : {
+    "start" : 1775991973699,
+    "stop" : 1775991974063,
+    "duration" : 364
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Отправка POST запроса на '/api/v1/courier/login'",
+      "time" : {
+        "start" : 1775991973699,
+        "stop" : 1775991974061,
+        "duration" : 362
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "d0c664b66f439692",
+        "name" : "Request URL",
+        "source" : "d0c664b66f439692.txt",
+        "type" : "text/plain",
+        "size" : 66
+      }, {
+        "uid" : "1759ac41d63504f0",
+        "name" : "Request JSON",
+        "source" : "1759ac41d63504f0.txt",
+        "type" : "text/plain",
+        "size" : 26
+      }, {
+        "uid" : "8f5912feda9db57",
+        "name" : "Response Status",
+        "source" : "8f5912feda9db57.txt",
+        "type" : "text/plain",
+        "size" : 3
+      }, {
+        "uid" : "84f727f6b1bad115",
+        "name" : "Response Body",
+        "source" : "84f727f6b1bad115.txt",
+        "type" : "text/plain",
+        "size" : 80
+      } ],
+      "parameters" : [ {
+        "name" : "endpoint",
+        "value" : "'/api/v1/courier/login'"
+      }, {
+        "name" : "data",
+        "value" : "None"
+      }, {
+        "name" : "json",
+        "value" : "{'password': 'bdatzyacmu'}"
+      }, {
+        "name" : "headers",
+        "value" : "None"
+      } ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "attachmentsCount" : 4,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 1,
+    "hasContent" : true,
+    "attachmentsCount" : 4,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "Логин курьера"
+  }, {
+    "name" : "story",
+    "value" : "Негативные тесты - валидация"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_login_courier"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestLoginCourier"
+  }, {
+    "name" : "host",
+    "value" : "HOME-PC"
+  }, {
+    "name" : "thread",
+    "value" : "3824-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_login_courier"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "missing_field",
+    "value" : "'login'"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "9ddbefbd6d675ef7.json",
+  "parameterValues" : [ "'login'" ]
+}

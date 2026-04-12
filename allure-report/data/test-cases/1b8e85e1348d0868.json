@@ -1,0 +1,122 @@
+{
+  "uid" : "1b8e85e1348d0868",
+  "name" : "Создание курьера без firstName - возвращает код 201",
+  "fullName" : "tests.test_create_courier.TestCreateCourier#test_create_courier_without_firstname_returns_201",
+  "historyId" : "a914f0290251bd067e7061d6bacf17e0",
+  "time" : {
+    "start" : 1775991931895,
+    "stop" : 1775991932271,
+    "duration" : 376
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Отправка POST запроса на '/api/v1/courier'",
+      "time" : {
+        "start" : 1775991931896,
+        "stop" : 1775991932269,
+        "duration" : 373
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "ec50ad5d6d9ccbfa",
+        "name" : "Request URL",
+        "source" : "ec50ad5d6d9ccbfa.txt",
+        "type" : "text/plain",
+        "size" : 60
+      }, {
+        "uid" : "e09979ae799af73a",
+        "name" : "Request Data",
+        "source" : "e09979ae799af73a.txt",
+        "type" : "text/plain",
+        "size" : 49
+      }, {
+        "uid" : "8098f9f783cf8581",
+        "name" : "Response Status",
+        "source" : "8098f9f783cf8581.txt",
+        "type" : "text/plain",
+        "size" : 3
+      }, {
+        "uid" : "d2307c2f5290f346",
+        "name" : "Response Body",
+        "source" : "d2307c2f5290f346.txt",
+        "type" : "text/plain",
+        "size" : 11
+      } ],
+      "parameters" : [ {
+        "name" : "endpoint",
+        "value" : "'/api/v1/courier'"
+      }, {
+        "name" : "data",
+        "value" : "{'login': 'gxuefegwkm', 'password': 'knococnqav'}"
+      }, {
+        "name" : "json",
+        "value" : "None"
+      }, {
+        "name" : "headers",
+        "value" : "None"
+      } ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "attachmentsCount" : 4,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 1,
+    "hasContent" : true,
+    "attachmentsCount" : 4,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "story",
+    "value" : "Позитивные тесты"
+  }, {
+    "name" : "feature",
+    "value" : "Создание курьера"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_create_courier"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestCreateCourier"
+  }, {
+    "name" : "host",
+    "value" : "HOME-PC"
+  }, {
+    "name" : "thread",
+    "value" : "3824-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_create_courier"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "1b8e85e1348d0868.json",
+  "parameterValues" : [ ]
+}

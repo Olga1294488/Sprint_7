@@ -1,0 +1,143 @@
+{
+  "uid" : "446f98c0ef4a1282",
+  "name" : "Создание заказа с различными вариантами цветов - возвращает track",
+  "fullName" : "tests.test_create_order.TestCreateOrder#test_create_order_with_colors_returns_track",
+  "historyId" : "5d722af8fe6db5239d5b81dae15abc08",
+  "time" : {
+    "start" : 1775991935469,
+    "stop" : 1775991935879,
+    "duration" : 410
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Создание заказа с цветом: без указания цвета",
+      "time" : {
+        "start" : 1775991935469,
+        "stop" : 1775991935469,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false
+    }, {
+      "name" : "Отправка POST запроса на '/api/v1/orders'",
+      "time" : {
+        "start" : 1775991935469,
+        "stop" : 1775991935877,
+        "duration" : 408
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "c240d7ce85cc2b74",
+        "name" : "Request URL",
+        "source" : "c240d7ce85cc2b74.txt",
+        "type" : "text/plain",
+        "size" : 59
+      }, {
+        "uid" : "ddc5e1bcbdcd134c",
+        "name" : "Request JSON",
+        "source" : "ddc5e1bcbdcd134c.txt",
+        "type" : "text/plain",
+        "size" : 236
+      }, {
+        "uid" : "38cf723c1fbed4bf",
+        "name" : "Response Status",
+        "source" : "38cf723c1fbed4bf.txt",
+        "type" : "text/plain",
+        "size" : 3
+      }, {
+        "uid" : "6f08c0632789ec4a",
+        "name" : "Response Body",
+        "source" : "6f08c0632789ec4a.txt",
+        "type" : "text/plain",
+        "size" : 16
+      } ],
+      "parameters" : [ {
+        "name" : "endpoint",
+        "value" : "'/api/v1/orders'"
+      }, {
+        "name" : "data",
+        "value" : "None"
+      }, {
+        "name" : "json",
+        "value" : "{'firstName': 'Алексей', 'lastName': 'Иванов', 'address': 'ул. Центральная, 1', 'metroStation': 1, 'phone': '+79991234567', 'rentTime': 5, 'deliveryDate': '2024-12-31', 'comment': 'Тестовый заказ'}"
+      }, {
+        "name" : "headers",
+        "value" : "None"
+      } ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "attachmentsCount" : 4,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 2,
+    "hasContent" : true,
+    "attachmentsCount" : 4,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "Создание заказа"
+  }, {
+    "name" : "story",
+    "value" : "Параметризация цветов"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_create_order"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestCreateOrder"
+  }, {
+    "name" : "host",
+    "value" : "HOME-PC"
+  }, {
+    "name" : "thread",
+    "value" : "3824-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_create_order"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "colors",
+    "value" : "None"
+  }, {
+    "name" : "description",
+    "value" : "'без указания цвета'"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "446f98c0ef4a1282.json",
+  "parameterValues" : [ "None", "'без указания цвета'" ]
+}
